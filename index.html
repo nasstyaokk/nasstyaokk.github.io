@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anastasiya — Junior Developer & Presentation Designer</title>
+<meta name="claude:search" content="Colorful dark portfolio website of Anastasiya, a junior developer, web developer and presentation designer studying Software Engineering. One-page site with about, skills, projects, education, languages and contacts. Dark background with gradient accents in violet, pink, orange and teal.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#0d0b14;--card:#16131f;--text:#f2f0f7;--muted:#9a95aa;--line:#272235;--c1:#8b5cf6;--c2:#ec4899;--c3:#f59e0b;--c4:#14b8a6;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font:16px/1.7 "Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;background:radial-gradient(600px 400px at 85% -5%,rgba(139,92,246,.28),transparent),radial-gradient(500px 380px at -5% 30%,rgba(236,72,153,.16),transparent),radial-gradient(500px 400px at 100% 75%,rgba(20,184,166,.14),transparent),var(--bg)}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;flex-wrap:wrap;gap:12px;font-size:.85rem}
+nav b{font-weight:700;letter-spacing:.02em}
+nav a{color:var(--muted);text-decoration:none;margin-left:20px;transition:color .2s}
+nav a:hover{color:var(--c2)}
+.hero{padding:90px 0 70px}
+.pill{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;color:var(--muted);background:rgba(255,255,255,.03);margin-bottom:24px}
+.pill i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c4);margin-right:8px;box-shadow:0 0 10px var(--c4)}
+h1{font-weight:800;font-size:clamp(3rem,13vw,6.6rem);line-height:1;letter-spacing:-.04em;margin:0 0 22px}
+h1 span{background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:1.05rem;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px 10px}
+.role b{font-weight:600;padding:5px 14px;border-radius:999px;font-size:.88rem}
+.role b:nth-child(1){background:rgba(139,92,246,.18);color:#c4b0ff}
+.role b:nth-child(2){background:rgba(236,72,153,.18);color:#ff9ccb}
+.role b:nth-child(3){background:rgba(245,158,11,.18);color:#fcd079}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:520px;margin:0 0 30px}
+.btn{display:inline-block;padding:13px 26px;border-radius:12px;text-decoration:none;font-weight:600;margin:0 10px 10px 0;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:linear-gradient(90deg,var(--c1),var(--c2));color:#fff;box-shadow:0 8px 28px rgba(139,92,246,.35)}
+.btn.o{border:1.5px solid var(--line);color:var(--text)}
+.btn.o:hover{border-color:var(--c4)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 22px;font-size:1.7rem;font-weight:700;letter-spacing:-.02em}
+h2 em{font-style:normal;font-size:.85rem;margin-right:12px;font-weight:600;color:var(--c2);letter-spacing:.1em}
+section>p{margin:0;max-width:640px;color:#cfcbdb}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--k);border-radius:14px;padding:18px;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card h3{margin:0 0 6px;font-size:1.05rem;color:var(--k)}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.k1{--k:var(--c1)}.k2{--k:var(--c2)}.k3{--k:var(--c3)}.k4{--k:var(--c4)}
+.tags{margin-top:18px}
+.tags span{display:inline-block;padding:6px 15px;border-radius:999px;margin:0 8px 8px 0;font-size:.9rem;border:1px solid var(--k);color:var(--k)}
+.rows div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.rows div:last-child{border-bottom:0}
+.rows span{color:var(--c4);text-align:right}
+a.l{color:var(--text);font-weight:600;text-decoration:none;border-bottom:2px solid var(--c2)}
+a.l:hover{color:var(--c2)}
+.cta{display:block;font-size:clamp(1.1rem,4.6vw,1.8rem);font-weight:600;color:var(--text);text-decoration:none;padding:6px 0;word-break:break-word}
+.cta:nth-child(1):hover{color:var(--c1)}.cta:nth-child(2):hover{color:var(--c3)}.cta:nth-child(3):hover{color:var(--c4)}.cta:nth-child(4):hover{color:var(--c2)}
+footer{padding:34px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
+@media(max-width:640px){.hero{padding:60px 0 50px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Anastasiya</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<span class="pill"><i></i>Open to internships &amp; junior roles</span>
+<h1>Hi, I’m<br><span>Anastasiya.</span></h1>
+<div class="role"><b>Junior Developer</b><b>Web Developer</b><b>Presentation Designer</b></div>
+<p>I combine code and design to build functional, visually appealing and well-structured digital projects.</p>
+<a class="btn p" href="#contact">Get in touch</a><a class="btn o" href="#projects">See my work</a>
+</header>
+
+<section id="about">
+<h2><em>01</em>About me</h2>
+<p>I am an aspiring IT specialist currently studying Software Engineering. I have experience with Python and C++ programming, independently creating websites using code, and designing professional presentations. I enjoy combining technical and creative skills to develop functional, visually appealing, and well-structured digital projects. I am responsible, detail-oriented, and motivated to gain professional experience and continuously improve my skills.</p>
+</section>
+
+<section id="skills">
+<h2><em>02</em>Skills &amp; services</h2>
+<div class="grid">
+<div class="card k1"><h3>Programming</h3><p>Python and C++.</p></div>
+<div class="card k2"><h3>Web development</h3><p>Website development and design; custom websites created with code.</p></div>
+<div class="card k3"><h3>Presentations</h3><p>Presentation design and development.</p></div>
+<div class="card k4"><h3>Visual structure</h3><p>Information structuring and visual content design.</p></div>
+</div>
+<div class="tags"><span style="--k:var(--c1)">Python</span><span style="--k:var(--c2)">C++</span><span style="--k:var(--c3)">Git</span><span style="--k:var(--c4)">GitHub</span><span style="--k:var(--c1)">Visual Studio Code</span></div>
+</section>
+
+<section id="projects">
+<h2><em>03</em>Projects &amp; presentations</h2>
+<div class="grid"><div class="card k2"><h3>lab-git</h3><p>Version control with Git and GitHub.</p><p style="margin-top:10px"><a class="l" href="https://github.com/nasstyaokk/lab-git">View on GitHub →</a></p></div><div class="card k1"><h3>Travel Guide</h3><p>Presentation design: a visual travel guide deck.</p><p style="margin-top:10px"><a class="l" href="https://claude.ai/artifact/BNzkfw4MH2qV6XktwuSX3A">View presentation →</a></p></div><div class="card k3"><h3>Architecture &amp; Interior Design</h3><p>Presentation on principles, styles, process and trends.</p><p style="margin-top:10px"><a class="l" href="https://claude.ai/artifact/4J6qd5UAo5kReNwBCu43kJ">View presentation →</a></p></div></div>
+</section>
+
+<section id="education">
+<h2><em>04</em>Education</h2>
+<div class="rows">
+<div>National Technical University «Kharkiv Polytechnic Institute»<span>2026–2031</span></div>
+<div>Software Engineering<span>In progress</span></div>
+</div>
+<h2 style="margin-top:36px"><em>05</em>Languages</h2>
+<div class="rows"><div>Ukrainian<span>Native</span></div><div>Russian<span>Native</span></div><div>English<span>B2</span></div></div>
+</section>
+
+<section id="contact">
+<h2><em>06</em>Let’s work together</h2>
+<div>
+<a class="cta" href="mailto:anastasiya11022008@gmail.com">anastasiya11022008@gmail.com</a>
+<a class="cta" href="https://github.com/nasstyaokk">github.com/nasstyaokk</a>
+<a class="cta" href="https://t.me/nasstyaokk">Telegram: @nasstyaokk</a>
+<a class="cta" href="tel:+380971429747">+380 97 142 97 47</a>
+</div>
+</section>
+
+<footer>© 2026 Anastasiya</footer>
+</div>
+</body>
+</html>
